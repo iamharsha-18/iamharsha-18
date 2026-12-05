@@ -1,4 +1,4 @@
-# 💫 About Me:
+ About Me:
 Currently Working On<br>Building APAS – AI Project Analyzer System (MVP): project parser, tech stack detection, rule-based scoring engine, and structured JSON reporting.<br>Open to Collaboration<br>Collaborating on AI-driven SaaS tools, especially systems focused on automation, code analysis, and developer productivity.<br>Seeking Help With<br>Improving accuracy of tech stack detection and designing a reliable scoring logic for real-world project evaluation.<br>Currently Learning<br>System design for scalable backends, AI-assisted analysis pipelines, and production-ready SaaS architecture.<br>Ask me about<br>Python problem-solving, backend fundamentals, and building structured full-stack projects from scratch.<br>Fun Fact<br>Executing a strict roadmap to turn APAS into a deployable SaaS product, not just another unfinished project.
 
 
