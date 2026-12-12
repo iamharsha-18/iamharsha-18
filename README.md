@@ -1,132 +1,228 @@
 
-<h1 align="center">Hey, I'm Harsha 👋</h1>
+<div align="center">
 
-<h3 align="center">Engineering Student | Python Developer | AI & Backend Enthusiast</h3>
+# HARsha
 
-<p align="center">
-  Building practical software, exploring AI, and learning how to design systems that solve real-world problems.
-</p>
+### Hi, I'm Harsha 👋
 
----
+**Engineering Student | Python Developer | Software & AI Enthusiast**
 
-## 👨‍💻 About Me
+Building software, exploring intelligent systems, and learning through real-world projects.
 
-**Currently Working On**  
-Building APAS – AI Project Analyzer System (MVP), featuring project parsing, technology stack detection, a rule-based scoring engine, and structured JSON reporting.
+<br>
 
-**Open to Collaboration**  
-Collaborating on AI-driven SaaS tools, especially projects involving automation, code analysis, and developer productivity.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Building+ideas+into+working+software;Exploring+AI+%26+Backend+Engineering;Learning+System+Design+%26+Automation;Always+experimenting.+Always+building." />
 
-**Seeking Help With**  
-Improving technology stack detection accuracy and designing reliable scoring logic for real-world software project evaluation.
+<br>
 
-**Currently Learning**  
-System design for scalable backends, AI-assisted analysis pipelines, and production-ready SaaS architecture.
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/iamharsha-18)
+![Profile Views](https://komarev.com/ghpvc/?username=iamharsha-18&style=for-the-badge&color=blue)
 
-**Ask Me About**  
-Python problem-solving, backend fundamentals, and building structured full-stack projects from scratch.
-
-**Fun Fact**  
-I enjoy turning ideas into working software and following a structured roadmap to build products rather than leaving them as unfinished experiments.
+</div>
 
 ---
 
-## 🚀 Projects
+# 01. About Me
 
-A few projects I've worked on and experimented with:
+I'm an engineering student interested in software engineering, backend development, artificial intelligence, and cybersecurity.
 
-| Project | Description |
-|---|---|
-| [Electrochemical Device Management](https://github.com/iamharsha-18/Electrochemical_device_management) | A web-based application for electrochemical device management. |
-| [APAS](https://github.com/iamharsha-18/APAS) | AI Project Analyzer System for automated software project analysis. |
-| [FlashCardQuiz](https://github.com/iamharsha-18/FlashCardQuiz) | A flashcard-based quiz application. |
-| [algomind2](https://github.com/iamharsha-18/algomind2) | A JavaScript-based programming project. |
-| [silent-signals](https://github.com/iamharsha-18/silent-signals) | An experimental software project. |
-| Cross Portal OTP Authentication Bypass | A security research project exploring OTP authentication and validation weaknesses. |
+I enjoy understanding how systems work, experimenting with different technologies, and building projects that solve practical problems.
+
+### Currently Working On
+Building full-stack applications and exploring AI-powered software, automation, and backend systems.
+
+### Open to Collaboration
+AI-driven SaaS products, developer productivity tools, automation systems, and interesting software projects.
+
+### Seeking Help With
+Backend architecture, scalable application design, software engineering practices, and improving code quality.
+
+### Currently Learning
+Python, system design, backend development, AI engineering, and production-ready application architecture.
+
+### Ask Me About
+Python problem-solving, programming fundamentals, backend development, and building full-stack projects.
+
+### Fun Fact
+I prefer learning by building actual projects rather than just collecting programming languages and frameworks.
 
 ---
 
-## 💻 Tech Stack
+# 02. Featured Projects
+
+A collection of projects I've built, explored, and worked on.
+
+<table>
+<tr>
+<td width="50%">
+
+### Electrochemical Device Management
+
+A web-based project focused on managing electrochemical devices.
+
+**Technology:** HTML
+
+[View Repository →](https://github.com/iamharsha-18/Electrochemical_device_management)
+
+</td>
+<td width="50%">
+
+### FlashCardQuiz
+
+A flashcard-based quiz application designed around interactive learning.
+
+**Technology:** HTML
+
+[View Repository →](https://github.com/iamharsha-18/FlashCardQuiz)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+### algomind2
+
+An experimental programming project focused on algorithms and logical problem-solving.
+
+**Technology:** JavaScript
+
+[View Repository →](https://github.com/iamharsha-18/algomind2)
+
+</td>
+<td width="50%">
+
+### silent-signals
+
+A JavaScript-based project exploring software development and implementation.
+
+**Technology:** JavaScript
+
+[View Repository →](https://github.com/iamharsha-18/silent-signals)
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2">
+
+### Cross Portal OTP Authentication Bypass
+
+A cybersecurity research project exploring OTP authentication mechanisms, validation weaknesses, and authentication security.
+
+**Focus:** Application Security | Authentication | Security Testing
+
+</td>
+</tr>
+</table>
+
+---
+
+# 03. Technical Arsenal
+
+Technologies and tools I've explored and worked with throughout my development journey.
 
 ### Programming Languages
 
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 
 ### Frontend Development
 
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
-### Backend & Cloud
+### Backend, Cloud & Databases
 
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
-![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=firebase&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![PocketBase](https://img.shields.io/badge/pocketbase-%23b8dbe4.svg?style=for-the-badge&logo=Pocketbase&logoColor=black)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
-![Gunicorn](https://img.shields.io/badge/gunicorn-%298729.svg?style=for-the-badge&logo=gunicorn&logoColor=white)
-![OpenAPI Specification](https://img.shields.io/badge/openapiinitiative-%23000000.svg?style=for-the-badge&logo=openapiinitiative&logoColor=white)
+![PocketBase](https://img.shields.io/badge/PocketBase-B8DBE4?style=for-the-badge&logo=pocketbase&logoColor=black)
+![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=jsonwebtokens)
+![OpenAPI](https://img.shields.io/badge/OpenAPI-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white)
+![Gunicorn](https://img.shields.io/badge/Gunicorn-499848?style=for-the-badge&logo=gunicorn&logoColor=white)
 
-### Data & Analytics
+### Data Science & Analytics
 
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge&logo=matplotlib&logoColor=black)
 
-### Tools & Platforms
+### Development Tools & Platforms
 
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
-![TOR](https://img.shields.io/badge/tor-%237E4798.svg?style=for-the-badge&logo=tor-project&logoColor=white)
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=iamharsha-18&theme=dark&hide_border=false&include_all_commits=false&count_private=false" width="49%" />
-  <img src="https://nirzak-streak-stats.vercel.app/?user=iamharsha-18&theme=dark&hide_border=false" width="49%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamharsha-18&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" width="50%" />
-</p>
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![Tor](https://img.shields.io/badge/Tor-7E4798?style=for-the-badge&logo=torproject&logoColor=white)
 
 ---
 
-## 📈 Contribution Activity
+# 04. Engineering Interests
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=iamharsha-18&theme=github-dark&hide_border=true" width="100%" />
-</p>
+Things I enjoy exploring beyond writing code.
+
+| Domain | Interests |
+|---|---|
+| Backend Engineering | APIs, databases, server-side architecture |
+| Artificial Intelligence | AI applications, intelligent automation |
+| Software Engineering | Clean code, modular design, problem-solving |
+| Cybersecurity | Authentication, application security |
+| System Design | Scalable systems, architecture, reliability |
+| Developer Tools | Productivity, automation, development workflows |
 
 ---
 
-## 🤝 Let's Connect
+# 05. GitHub Analytics
 
-I'm always interested in connecting with developers, learning from others, and collaborating on interesting projects.
+<div align="center">
 
-If you're building something around AI, backend development, automation, or software engineering, let's connect.
+### Overall Statistics
 
-<p align="center">
-  <a href="https://github.com/iamharsha-18">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=iamharsha-18&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=iamharsha-18&style=flat-square&color=blue" />
-</p>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamharsha-18&layout=compact&theme=tokyonight&hide_border=true" />
 
-<h3 align="center">Building today. Learning for tomorrow.</h3>
+### Contribution Streak
+
+<img width="65%" src="https://nirzak-streak-stats.vercel.app/?user=iamharsha-18&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+# 06. Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=iamharsha-18&theme=tokyo-night&hide_border=true&area=true" />
+
+</div>
+
+---
+
+# 07. Let's Connect
+
+I'm always interested in connecting with people who enjoy building software, exploring technology, and solving real-world problems.
+
+Whether it's sharing ideas, discussing engineering, or collaborating on a project, feel free to reach out.
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iamharsha-18)
+
+<br>
+
+**Thanks for visiting my profile!**
+
+*Building, learning, experimenting, and improving — one project at a time.*
+
+</div>
