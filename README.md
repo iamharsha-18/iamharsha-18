@@ -200,11 +200,11 @@ Things I enjoy exploring beyond writing code.
 
 
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=iamharsha-18&theme=github-compact&hide_border=true&area=true" />
-</p>
+# 📈 Contribution Activity
 
----
+<p align="center">
+  <img width="100%" src="https://gitshine.com/graph?username=iamharsha-18&theme=github-compact&hide_border=true&area=true" />
+</p>
 
 # 07. Let's Connect
 
