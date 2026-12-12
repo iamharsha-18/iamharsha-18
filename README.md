@@ -183,29 +183,26 @@ Things I enjoy exploring beyond writing code.
 
 # 05. GitHub Analytics
 
-<div align="center">
 
-### Overall Statistics
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=iamharsha-18&theme=dark&hide_border=false&show_icons=true" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=iamharsha-18&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamharsha-18&theme=dark&hide_border=false&layout=compact" />
+</p>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamharsha-18&layout=compact&theme=tokyonight&hide_border=true" />
-
-### Contribution Streak
-
-<img width="65%" src="https://nirzak-streak-stats.vercel.app/?user=iamharsha-18&theme=tokyonight&hide_border=true" />
-
-</div>
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com/?user=iamharsha-18&theme=dark&hide_border=false" />
+</p>
 
 ---
 
 # 06. Contribution Activity
 
-<div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=iamharsha-18&theme=tokyo-night&hide_border=true&area=true" />
 
-</div>
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=iamharsha-18&theme=github-compact&hide_border=true&area=true" />
+</p>
 
 ---
 
