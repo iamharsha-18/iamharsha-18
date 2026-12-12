@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# HARsha
+# HaRsha
 
 ### Hi, I'm Harsha 👋
 
