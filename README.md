@@ -1,5 +1,6 @@
-
 <div align="center">
+
+<img src="assets/harsha-avatar.webp" width="190" alt="Harsha wearing a Spider-Man half mask" />
 
 # HaRsha
 
@@ -11,7 +12,7 @@ Building software, exploring intelligent systems, and learning through real-worl
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Building+ideas+into+working+software;Exploring+AI+%26+Backend+Engineering;Learning+System+Design+%26+Automation;Always+experimenting.+Always+building." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Building+ideas+into+working+software;Exploring+AI+%26+Backend+Engineering;Learning+System+Design+%26+Automation;Always+experimenting.+Always+building." alt="Typing introduction" />
 
 <br>
 
@@ -183,28 +184,24 @@ Things I enjoy exploring beyond writing code.
 
 # 05. GitHub Analytics
 
-
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=iamharsha-18&theme=dark&hide_border=false&show_icons=true" />
-
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamharsha-18&theme=dark&hide_border=false&layout=compact" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=iamharsha-18&theme=dark&hide_border=false&show_icons=true" alt="Harsha's GitHub statistics" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamharsha-18&theme=dark&hide_border=false&layout=compact" alt="Most used programming languages" />
 </p>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com/?user=iamharsha-18&theme=dark&hide_border=false" />
+  <img width="70%" src="https://streak-stats.demolab.com/?user=iamharsha-18&theme=dark&hide_border=false" alt="GitHub contribution streak" />
 </p>
 
 ---
 
 # 06. Contribution Activity
 
-
-
-# 📈 Contribution Activity
-
 <p align="center">
-  <img width="100%" src="https://gitshine.com/graph?username=iamharsha-18&theme=github-compact&hide_border=true&area=true" />
+  <img width="100%" src="https://gitshine.com/graph?username=iamharsha-18&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity graph" />
 </p>
+
+---
 
 # 07. Let's Connect
 
